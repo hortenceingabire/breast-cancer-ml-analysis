@@ -10,7 +10,7 @@
 
 # \## Dataset
 
-# Breast Cancer Wisconsin dataset from sklearn.
+# Breast Cancer Wisconsin dataset
 
 # 
 
